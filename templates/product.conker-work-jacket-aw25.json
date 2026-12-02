@@ -1760,7 +1760,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p>Hearty cloth, this, made exclusively with the undyed yarn of Hebridean sheep. It has a pleasing, fuzzy texture, with flecks of light grey and white.</p>",
+                "text": "<p>Pray you never run into some Herdwick sheep on a dark night in the Lake District. They're a tough, rough breed, see, and the character which sees them endure the wind and rain of Cumbria at 3,000 feet finds its way into this cloth. It's a coarse, wiry, all-natural rendition of a classic estate tweed that is very much at one with the great outdoors.</p>",
                 "width": "100%",
                 "max_width": "normal",
                 "custom_max_width": 100,
