@@ -105,7 +105,7 @@
   {%- endif -%}
 </span>
 
-<div style="font-style: italic;">Orders placed by 16th December will be delivered in time for Christmas.</div>
+{% unless product.gift_card? %}<div style="font-style: italic;">Orders placed by 16th December will be delivered in time for Christmas.</div>{% endunless %}
 
 {% if block.settings.show_pickup_availability %}
   <script
